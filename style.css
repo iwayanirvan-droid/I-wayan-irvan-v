@@ -1,0 +1,455 @@
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+nav {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* ========================================
+   HOME
+======================================== */
+
+.hero {
+    min-height: 90vh;
+    padding: 70px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hello {
+    color: #38bdf8;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin: 10px 0;
+}
+
+.hero h2 {
+    font-size: 28px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.hero-text > p:not(.hello) {
+    color: #94a3b8;
+    font-size: 18px;
+}
+
+/* ========================================
+   FOTO PROFIL
+======================================== */
+
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile img {
+    width: 240px;
+    height: 240px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid #38bdf8;
+
+    padding: 3px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+
+    transition: 0.3s;
+}
+
+.profile img:hover {
+    transform: scale(1.04);
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.buttons {
+    margin-top: 30px;
+
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background: #38bdf8;
+
+    color: #0f172a;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn.outline {
+    background: transparent;
+
+    border: 1px solid #38bdf8;
+
+    color: #38bdf8;
+}
+
+/* ========================================
+   SECTION
+======================================== */
+
+.section {
+    padding: 80px 8%;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+.title {
+    font-size: 35px;
+
+    margin-bottom: 40px;
+
+    text-align: center;
+}
+
+.title::after {
+    content: "";
+
+    display: block;
+
+    width: 60px;
+
+    height: 4px;
+
+    background: #38bdf8;
+
+    margin: 12px auto;
+
+    border-radius: 10px;
+}
+
+/* ========================================
+   TENTANG SAYA
+======================================== */
+
+.about-box {
+    max-width: 800px;
+
+    margin: auto;
+
+    background: #1e293b;
+
+    padding: 35px;
+
+    border-radius: 15px;
+}
+
+.about-box p {
+    color: #cbd5e1;
+
+    margin-bottom: 15px;
+}
+
+/* ========================================
+   KEAHLIAN
+======================================== */
+
+.skills-container {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.skill {
+    background: #1e293b;
+
+    padding: 30px 20px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-7px);
+}
+
+.skill h3 {
+    color: #38bdf8;
+
+    margin-bottom: 10px;
+}
+
+.skill p {
+    color: #94a3b8;
+}
+
+/* ========================================
+   PROJECT
+======================================== */
+
+.projects-container {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.project {
+    background: #1e293b;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+}
+
+.project-number {
+    color: #38bdf8;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.project h3 {
+    margin-bottom: 12px;
+}
+
+.project p {
+    color: #94a3b8;
+
+    margin-bottom: 20px;
+}
+
+.project span {
+    display: inline-block;
+
+    padding: 5px 12px;
+
+    border: 1px solid #38bdf8;
+
+    border-radius: 20px;
+
+    color: #38bdf8;
+
+    font-size: 13px;
+}
+
+/* ========================================
+   KONTAK
+======================================== */
+
+.contact {
+    text-align: center;
+}
+
+.contact > p {
+    color: #94a3b8;
+}
+
+.contact-list {
+    margin-top: 25px;
+
+    color: #cbd5e1;
+}
+
+.contact-list p {
+    margin: 8px 0;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    border-top: 1px solid #1e293b;
+
+    color: #64748b;
+}
+
+/* ========================================
+   TABLET / HP
+======================================== */
+
+@media (max-width: 800px) {
+
+    nav {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+
+        text-align: center;
+
+        padding-top: 50px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .buttons {
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+    /* FOTO PROFIL DI HP */
+
+    .profile img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   HP KECIL
+======================================== */
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .profile img {
+        width: 170px;
+        height: 170px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    nav {
+        padding: 15px 20px;
+    }
+
+    nav ul {
+        font-size: 14px;
+    }
+}
