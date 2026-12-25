@@ -758,3 +758,68 @@ body {
   max-width: 100%;
   overflow-x: hidden;
 }
+
+/* CONTACT FORM */
+.contact-form {
+  width: 100%;
+  max-width: 650px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  color: inherit;
+  font: inherit;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-submit {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.form-note {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #60a5fa;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .contact-form {
+    margin: 24px auto;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 14px;
+  }
+}
