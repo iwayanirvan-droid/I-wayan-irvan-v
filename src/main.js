@@ -47,8 +47,7 @@ document.querySelector('#app').innerHTML = `
 
       <div class="hero-image">
         <div class="image-glow"></div>
-        <img src="/images/profil.webp"
-          alt="Foto I Wayan Irvan Valentino">
+<img src="${import.meta.env.BASE_URL}images/profil.webp"          alt="Foto I Wayan Irvan Valentino">
       </div>
     </section>
 
@@ -244,8 +243,7 @@ document.querySelector('#app').innerHTML = `
           <div class="project-number">01</div>
 
           <img
-            src="/images/certificates/gebyar-fsip-2026.webp"
-            alt="Sertifikat Juara 2 Gebyar FSIP 2026"
+src="${import.meta.env.BASE_URL}images/certificates/gebyar-fsip-2026.webp"            alt="Sertifikat Juara 2 Gebyar FSIP 2026"
             class="certificate-image"
           >
 
@@ -264,7 +262,7 @@ document.querySelector('#app').innerHTML = `
           <div class="project-number">02</div>
 
           <img
-            src="/images/certificates/foto-prestasi.webp"
+src="${import.meta.env.BASE_URL}images/certificates/foto-prestasi.webp"
             alt="Dokumentasi prestasi badminton Gebyar FSIP 2026"
             class="certificate-image"
           >
