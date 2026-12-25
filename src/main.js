@@ -39,11 +39,19 @@ document.querySelector('#app').innerHTML = `
           digital solutions that are useful and meaningful.
         </p>
 
-        <div class="hero-buttons">
-          <a href="#projects" class="btn-primary">Explore My Work</a>
-          <a href="#contact" class="btn-outline">Contact Me</a>
-        </div>
-      </div>
+       <div class="hero-buttons">
+  <a href="#projects" class="btn-primary">Explore My Work</a>
+
+  <a href="#contact" class="btn-outline">Contact Me</a>
+
+  <a
+    href="${import.meta.env.BASE_URL}CV_I_Wayan_Irvan_Valentino.pdf"
+    class="btn-outline"
+    download="CV_I_Wayan_Irvan_Valentino.pdf"
+  >
+    Download CV
+  </a>
+</div>
 
       <div class="hero-image">
         <div class="image-glow"></div>
