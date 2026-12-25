@@ -453,3 +453,24 @@ footer {
         font-size: 14px;
     }
 }
+.certificate-image {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.certificate-info h3 {
+  margin-bottom: 10px;
+}
+
+.certificate-info p {
+  margin-bottom: 8px;
+}
+
+.certificate-info span {
+  color: #4d9cff;
+  font-size: 14px;
+}

@@ -606,6 +606,155 @@ footer {
   background: #0056d6;
   transform: translateY(-5px);
 }
+/* Perbaikan tampilan mobile */
+@media (max-width: 600px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
 
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
+  .hero,
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
 
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 42px);
+    line-height: 1.2;
+    overflow-wrap: break-word;
+  }
+
+  .hero p {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+    text-align: center;
+  }
+
+  .navbar,
+  nav {
+    max-width: 100%;
+  }
+}
+
+/* =================================
+   FINAL RESPONSIVE MOBILE FIX
+================================= */
+
+@media (max-width: 550px) {
+  /* Navbar dan logo */
+  .navbar {
+    width: 100%;
+    padding: 15px 5%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: clamp(18px, 5vw, 23px);
+    letter-spacing: 1px;
+    min-width: 0;
+    max-width: calc(100% - 45px);
+    overflow-wrap: break-word;
+  }
+
+  .menu-toggle {
+    flex: 0 0 32px;
+  }
+
+  /* Hero */
+  .hero {
+    width: 100%;
+    min-height: auto;
+    padding: 115px 5% 65px;
+    gap: 25px;
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(30px, 9vw, 40px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-content h2 {
+    width: 100%;
+    max-width: 100%;
+    font-size: 15px;
+    line-height: 1.6;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-description {
+    width: 100%;
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-image {
+    width: 220px;
+    height: 270px;
+    max-width: 100%;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  /* Section dan kartu */
+  .section {
+    padding: 75px 5%;
+  }
+
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card,
+  .skill-card,
+  .project-card,
+  .contact-card {
+    padding: 22px 18px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .certificate-card img {
+    max-height: 250px;
+  }
+
+  .contact-links {
+    flex-direction: column;
+  }
+}
+
+/* Mencegah halaman melebar ke samping */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
